@@ -1,2 +1,2 @@
 # python_final_project
-My Python final project preposal
+My Python final project preproposal
