@@ -1,14 +1,14 @@
 Final Project Preproposal
 
-Project Name: TypeFight – Typing Boxing Game
+Project Name: TypeFight
 
 Project Description:
 
-For my final project, I want to create a boxing game using Python where players fight by typing words and sentences correctly.
+For my final project, I want to create a fighthing game using Python where players fight by typing words and sentences correctly.
 
 How It Will Work:
 
-The game will have two boxers. Players will be given random words or sentences to type. The faster and more accurately a player types, the stronger their punches will be. Each boxer will have a health bar, and the game will continue for multiple rounds until a winner is determined.
+The game will have two fighters. Players will be given random words or sentences to type. The faster and more accurately a player types, the stronger their punches will be. Each fighter will have a health bar, and the game will continue for multiple rounds until a winner is determined.
 
 Tools I Plan to Use:
 
@@ -18,4 +18,4 @@ Tools I Plan to Use:
 
 My Goal:
 
-My goal is to create a fun game that combines typing practice with boxing. I also want to improve my Python programming skills by working with loops, conditions, functions, and game development.
+My goal is to create a fun game that combines typing practice with fighting. I also want to improve my Python programming skills by working with loops, conditions, functions, and game development.
