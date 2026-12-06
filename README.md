@@ -32,6 +32,8 @@ faster than you**, so the only way to keep winning is to keep getting faster.
 3. Choose your fighter and arena, then press **START FIGHT**.
 4. Type the words as they appear. Every completed word is a punch, and a wrong letter restarts the word.
 
+> **Note:** The 3D models, arenas and sounds are not included in this repository because of their licenses. The videos above show the full game in action.
+
 ## The logic
 
 - **Typing speed** uses the standard WPM formula, where 5 letters count as one word:
