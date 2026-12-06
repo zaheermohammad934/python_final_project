@@ -1,0 +1,33 @@
+TYPE FIGHT - CREDITS
+====================
+
+Game
+  Made by Mohammad Kohistani
+
+Characters and animations
+  Mixamo by Adobe - https://www.mixamo.com
+  All characters and all of their animations.
+
+Arenas
+  "Ancient Chinese Arena" by zhuoyi0904
+    https://sketchfab.com/3d-models/ancient-chinese-arena-1bb1d60f152f4c9795ec8a411404efdf
+  "Hell arena" by 3DMAN
+    https://sketchfab.com/3d-models/hell-arena-14b8a6e3cba342f5a952ca5488180489
+
+  Both are licensed under Creative Commons Attribution 4.0 (CC BY 4.0):
+    https://creativecommons.org/licenses/by/4.0/
+  Changes: the models were resized and placed for this game, and the game converts their
+  materials to plain colour textures when it loads them.
+
+Announcer
+  AI voice "Game Announcer", generated with Fish Audio (free plan, non-commercial use)
+    https://fish.audio/m/aaa871a99a6747e5bb86052525f82ba3/
+
+Background music
+  "Gaming Music" by kiravale, from Pixabay
+    https://pixabay.com/music/video-games-gaming-music-593659/
+  Free for use under the Pixabay Content License: https://pixabay.com/service/license-summary/
+
+Engine
+  Panda3D - https://www.panda3d.org
+  panda3d-gltf - https://github.com/Moguri/panda3d-gltf
